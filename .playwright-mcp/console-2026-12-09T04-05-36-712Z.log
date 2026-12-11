@@ -1,0 +1,49 @@
+[    3571ms] [ERROR] Failed to load resource: the server responded with a status of 429 () @ https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dop%26oq%3Dop%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOTIVCAEQLhhDGMcBGLEDGNEDGIAEGIoFMgwIAhAAGEMYgAQYigUyDwgDEAAYQxixAxiABBiKBTIPCAQQLhhDGLEDGIAEGIoFMg0IBRAAGIMBGLEDGIAEMhAIBhAuGMcBGLEDGNEDGIAEMgoIBxAAGLEDGIAEMhMICBAuGMcBGLEDGNEDGIAEGIoF0gEIMTc1MmowajeoAgCwAgA%26sourceid%3Dchrome%26source%3Dchrome.ob%26ie%3DUTF-8&q=EhAkAUkAiLT2WmATcpSn597FGJKn49gGIjBChuqZe1mipgVpRJMu1WlLTTn95f87MqvDDbuLnfjaoxwhmwAhkgLmvDFXe7U-PbgyAnJSWgFDYKOJpo-rwv3B8gE:1
+[    5053ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LfwuyUTAAAAAOAmoS0fdqijC2PbbdH4kjq62Y1b&co=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbTo0NDM.&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=normal&s=VDy3Q0kP1W4NJAngHv7ebkxrvOAjGXd9VmyhMN1IMy6V8L7kbkA-RgiGjoBVjTND1tjhkW38VlgpBJwURdRSE7CLRxD4c_agDy7hA4st5tOm2zwcmzllX_LuXnu8Etk5v1hnriyBmm1MEyAms6V1i0RBpEOWVWAzwE9E-qYs83Fy3xT7e6j1Q9fG9kQGGFR7k1TUI0WvUS49DtOUeVqQjrjk_AtmSY6qtru5CbKKfAzm70QLNjIAk1kA6-3hUtPYq-gPgYjGo0XNbuwQyc8ESMzWXXL3kl0&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=kvkjlytd9xpd:1
+[    5899ms] ReferenceError: solveSimpleChallenge is not defined
+    at onload (https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dop%26oq%3Dop%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOTIVCAEQLhhDGMcBGLEDGNEDGIAEGIoFMgwIAhAAGEMYgAQYigUyDwgDEAAYQxixAxiABBiKBTIPCAQQLhhDGLEDGIAEGIoFMg0IBRAAGIMBGLEDGIAEMhAIBhAuGMcBGLEDGNEDGIAEMgoIBxAAGLEDGIAEMhMICBAuGMcBGLEDGNEDGIAEGIoF0gEIMTc1MmowajeoAgCwAgA%26sourceid%3Dchrome%26source%3Dchrome.ob%26ie%3DUTF-8&q=EhAkAUkAiLT2WmATcpSn597FGJKn49gGIjBChuqZe1mipgVpRJMu1WlLTTn95f87MqvDDbuLnfjaoxwhmwAhkgLmvDFXe7U-PbgyAnJSWgFDYKOJpo-rwv3B8gE:4:316)
+[    6621ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://www.google.com/recaptcha/enterprise/bframe?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6LfwuyUTAAAAAOAmoS0fdqijC2PbbdH4kjq62Y1b&bft=0dAFcWeA5ZYvdjT5Sw_cztFzMqJtkGQyT8yeEOlGbboC_5k4F1eEE5QNFIYa_vctF8Tfbbr6ONHbnWrR9HhZnKDVikPpPCXJH2tA:1
+[   26079ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://ops.clox.com.au/login?next=%2Fcarrier%2Fdrivers:1
+[   93620ms] [ERROR] Error: Worker failed to load. Check that the worker URL is correct.
+    at Worker.<anonymous> (https://ops.clox.com.au/assets/index-CfULh9Sx.js:718:19329) @ https://ops.clox.com.au/assets/index-CfULh9Sx.js:717
+[   93629ms] [ERROR] Error: Worker failed to load. Check that the worker URL is correct.
+    at Worker.<anonymous> (https://ops.clox.com.au/assets/index-CfULh9Sx.js:718:19329) @ https://ops.clox.com.au/assets/index-CfULh9Sx.js:717
+[  259533ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://ops.clox.com.au/trips/30616e3c-afa2-49fc-82d1-1db2e8833f41:1
+[  261132ms] [ERROR] Error: Worker failed to load. Check that the worker URL is correct.
+    at Worker.<anonymous> (https://ops.clox.com.au/assets/index-CfULh9Sx.js:718:19329) @ https://ops.clox.com.au/assets/index-CfULh9Sx.js:717
+[  261133ms] [ERROR] Error: Worker failed to load. Check that the worker URL is correct.
+    at Worker.<anonymous> (https://ops.clox.com.au/assets/index-CfULh9Sx.js:718:19329) @ https://ops.clox.com.au/assets/index-CfULh9Sx.js:717
+[  986292ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[ 1886894ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[ 1887301ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[35636396ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[35636397ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[35637599ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[35637603ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[35654857ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[35654865ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[36382909ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://opsapi.clox.com.au/v1/trips/30616e3c-afa2-49fc-82d1-1db2e8833f41:1
+[36384139ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://opsapi.clox.com.au/v1/trips/30616e3c-afa2-49fc-82d1-1db2e8833f41:1
+[36388063ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://ops.clox.com.au/trips/30616e3c-afa2-49fc-82d1-1db2e8833f41:1
+[36567192ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[37479159ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[38390882ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[39301917ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[40206430ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[40217416ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[41138280ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[41138392ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[42038229ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[42038248ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[42038969ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[42038970ms] [ERROR] Failed to load resource: net::ERR_NETWORK_IO_SUSPENDED @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[44636147ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[44636147ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[44653160ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[44653238ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[44713110ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[44713110ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[44720780ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[44720784ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
+[44736600ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://opsapi.clox.com.au/v1/notifications/unread-count:1
+[44736602ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://opsapi.clox.com.au/v1/driver/ewd/status:1
